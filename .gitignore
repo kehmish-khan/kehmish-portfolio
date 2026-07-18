@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Uploads (keep folder, ignore files)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Mongo memory / cache
+*.tgz
